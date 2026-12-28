@@ -1,188 +1,2217 @@
 [
   {
-    "id": "2e0ed2ba-7fe3-42cf-89c1-62a8e0da0a7b",
-    "term": "tour",
-    "translation": "тур",
+    "term": "on top",
+    "translation": "на поверхности",
     "learned": true
   },
   {
-    "id": "c70d4b51-bdad-4c53-8872-697346923c42",
-    "term": "few",
-    "translation": "несколько",
+    "term": "Orange",
+    "translation": "Апельсин",
     "learned": true
   },
   {
-    "id": "f4a34520-ef4e-4fef-b511-6a844e3053b3",
-    "term": "skiining",
-    "translation": "кататься",
+    "term": "tasty",
+    "translation": "вкусный",
     "learned": true
   },
   {
-    "id": "aad15d2d-f4bb-4212-986e-31e91fe36351",
-    "term": "take plays",
-    "translation": "проходить",
+    "term": "takeaway",
+    "translation": "на вынос",
     "learned": true
   },
   {
-    "id": "d11955e0-a386-43c0-8eda-2da8c28fa9a6",
-    "term": "spoons",
-    "translation": "ложки",
+    "term": "Beef",
+    "translation": "Говядина",
     "learned": true
   },
   {
-    "id": "be2ca5f5-e8a3-4b80-b070-17aff499c512",
-    "term": "available",
-    "translation": "доступный",
+    "term": "here",
+    "translation": "здесь",
     "learned": true
   },
   {
-    "id": "e15346cc-488b-4feb-af7e-4f499b212542",
-    "term": "float",
-    "translation": "плавать",
+    "term": "Flour",
+    "translation": "Мука",
     "learned": true
   },
   {
-    "id": "6f4d24e7-73ed-4fb5-9c60-324f6c5d36ec",
-    "term": "sounds",
-    "translation": "звучит",
+    "term": "onion",
+    "translation": "лук",
     "learned": true
   },
   {
-    "id": "91d49a36-6a98-4130-a43b-9ee17cef21c9",
+    "term": "count",
+    "translation": "считать",
+    "learned": true
+  },
+  {
+    "term": "seafood",
+    "translation": "морепродукты",
+    "learned": true
+  },
+  {
+    "term": "mushrooms",
+    "translation": "грибы",
+    "learned": true
+  },
+  {
+    "term": "shopping center",
+    "translation": "торговый центр",
+    "learned": true
+  },
+  {
+    "term": "Cucumber",
+    "translation": "Огурец",
+    "learned": true
+  },
+  {
+    "term": "exactly",
+    "translation": "точно",
+    "learned": true
+  },
+  {
+    "term": "Bird",
+    "translation": "Птица",
+    "learned": true
+  },
+  {
+    "term": "manual",
+    "translation": "инструкция",
+    "learned": true
+  },
+  {
+    "term": "bars of chocolate",
+    "translation": "плитки шоколада",
+    "learned": true
+  },
+  {
+    "term": "mayonnaise",
+    "translation": "майонез",
+    "learned": true
+  },
+  {
+    "term": "Pork",
+    "translation": "Свинина",
+    "learned": true
+  },
+  {
+    "term": "turkey",
+    "translation": "индейка",
+    "learned": true
+  },
+  {
+    "term": "Dairy",
+    "translation": "Молочный",
+    "learned": true
+  },
+  {
+    "term": "Parmesan",
+    "translation": "Пармезан",
+    "learned": true
+  },
+  {
+    "term": "honey",
+    "translation": "мед",
+    "learned": true
+  },
+  {
+    "term": "dish",
+    "translation": "блюдо",
+    "learned": true
+  },
+  {
+    "term": "spread",
+    "translation": "распространение",
+    "learned": true
+  },
+  {
+    "term": "Cottage cheese",
+    "translation": "Творог",
+    "learned": true
+  },
+  {
+    "term": "crisps",
+    "translation": "чипсы",
+    "learned": true
+  },
+  {
+    "term": "butter",
+    "translation": "сливочное масло",
+    "learned": true
+  },
+  {
+    "term": "carrot",
+    "translation": "морковь",
+    "learned": true
+  },
+  {
+    "term": "lettuce",
+    "translation": "салат",
+    "learned": true
+  },
+  {
+    "term": "camp",
+    "translation": "лагерь",
+    "learned": true
+  },
+  {
+    "term": "hungry",
+    "translation": "голодный",
+    "learned": true
+  },
+  {
+    "term": "salt",
+    "translation": "соль",
+    "learned": true
+  },
+  {
+    "term": "a tin",
+    "translation": "банка",
+    "learned": true
+  },
+  {
+    "term": "salmon",
+    "translation": "лосось",
+    "learned": true
+  },
+  {
+    "term": "invite",
+    "translation": "приглашать",
+    "learned": true
+  },
+  {
+    "term": "instead",
+    "translation": "вместо",
+    "learned": true
+  },
+  {
+    "term": "pepper",
+    "translation": "перец",
+    "learned": true
+  },
+  {
+    "term": "peas",
+    "translation": "горох",
+    "learned": true
+  },
+  {
+    "term": "a tub",
+    "translation": "ванна/упаковка",
+    "learned": true
+  },
+  {
+    "term": "packet",
+    "translation": "пакет",
+    "learned": true
+  },
+  {
+    "term": "a can",
+    "translation": "консервная банка",
+    "learned": true
+  },
+  {
+    "term": "bottle",
+    "translation": "бутылка",
+    "learned": true
+  },
+  {
+    "term": "bag",
+    "translation": "сумка/пакет",
+    "learned": true
+  },
+  {
+    "term": "this",
+    "translation": "этот",
+    "learned": true
+  },
+  {
+    "term": "required",
+    "translation": "требуемый",
+    "learned": true
+  },
+  {
+    "term": "wild strawberry",
+    "translation": "земляника",
+    "learned": true
+  },
+  {
+    "term": "brownie",
+    "translation": "Печенье",
+    "learned": true
+  },
+  {
+    "term": "a jar",
+    "translation": "баночка",
+    "learned": true
+  },
+  {
+    "term": "prepare",
+    "translation": "готовить",
+    "learned": true
+  },
+  {
+    "term": "on the way back",
+    "translation": "на обратном пути",
+    "learned": true
+  },
+  {
+    "term": "freezer",
+    "translation": "морозилка",
+    "learned": true
+  },
+  {
+    "term": "tuna",
+    "translation": "тунец",
+    "learned": true
+  },
+  {
+    "term": "a loaf of bread",
+    "translation": "буханка хлеба",
+    "learned": true
+  },
+  {
+    "term": "article",
+    "translation": "статья",
+    "learned": true
+  },
+  {
+    "term": "show",
+    "translation": "показывать",
+    "learned": true
+  },
+  {
+    "term": "take out",
+    "translation": "вытащить",
+    "learned": true
+  },
+  {
+    "term": "Take a snack",
+    "translation": "Сделать перекус",
+    "learned": true
+  },
+  {
+    "term": "a carton",
+    "translation": "картонная коробка",
+    "learned": true
+  },
+  {
+    "term": "changes",
+    "translation": "изменения",
+    "learned": true
+  },
+  {
+    "term": "strawberry",
+    "translation": "клубника",
+    "learned": true
+  },
+  {
+    "term": "sause",
+    "translation": "приправить",
+    "learned": true
+  },
+  {
+    "term": "for dessert",
+    "translation": "на десерт",
+    "learned": true
+  },
+  {
+    "term": "search",
+    "translation": "поиск",
+    "learned": true
+  },
+  {
+    "term": "come home",
+    "translation": "приходить домой",
+    "learned": true
+  },
+  {
+    "term": "shut",
+    "translation": "закрыть",
+    "learned": true
+  },
+  {
+    "term": "load",
+    "translation": "загружать",
+    "learned": true
+  },
+  {
+    "term": "brush my hair",
+    "translation": "расчесывать волосы",
+    "learned": true
+  },
+  {
+    "term": "away",
+    "translation": "прочь",
+    "learned": true
+  },
+  {
+    "term": "bathroom",
+    "translation": "ванная комната",
+    "learned": true
+  },
+  {
+    "term": "wet",
+    "translation": "мокрый",
+    "learned": true
+  },
+  {
+    "term": "cupboard",
+    "translation": "кухонный шкафчик",
+    "learned": true
+  },
+  {
+    "term": "shower",
+    "translation": "душ",
+    "learned": true
+  },
+  {
+    "term": "abroad",
+    "translation": "за границей",
+    "learned": true
+  },
+  {
+    "term": "empty",
+    "translation": "опустошить",
+    "learned": true
+  },
+  {
+    "term": "dishwasher",
+    "translation": "посудомойка",
+    "learned": true
+  },
+  {
+    "term": "get undress",
+    "translation": "раздеваться",
+    "learned": true
+  },
+  {
+    "term": "get dressed",
+    "translation": "одеваться",
+    "learned": true
+  },
+  {
+    "term": "habits",
+    "translation": "привычки",
+    "learned": true
+  },
+  {
+    "term": "queue",
+    "translation": "очередь",
+    "learned": true
+  },
+  {
+    "term": "had",
+    "translation": "имел",
+    "learned": true
+  },
+  {
+    "term": "suitcase",
+    "translation": "чемодан",
+    "learned": true
+  },
+  {
+    "term": "member",
+    "translation": "член",
+    "learned": true
+  },
+  {
+    "term": "become",
+    "translation": "становиться",
+    "learned": true
+  },
+  {
+    "term": "Somewhere else",
+    "translation": "Где-нибудь в другом месте",
+    "learned": true
+  },
+  {
+    "term": "only",
+    "translation": "только",
+    "learned": true
+  },
+  {
+    "term": "happen",
+    "translation": "случаться",
+    "learned": true
+  },
+  {
+    "term": "someone",
+    "translation": "кто-то",
+    "learned": true
+  },
+  {
+    "term": "into",
+    "translation": "в",
+    "learned": true
+  },
+  {
+    "term": "something",
+    "translation": "что-то",
+    "learned": true
+  },
+  {
+    "term": "join",
+    "translation": "присоединиться",
+    "learned": true
+  },
+  {
+    "term": "waiting",
+    "translation": "ожидание",
+    "learned": true
+  },
+  {
+    "term": "keep clothes",
+    "translation": "хранить одежду",
+    "learned": true
+  },
+  {
+    "term": "hide",
+    "translation": "прятать",
+    "learned": true
+  },
+  {
+    "term": "opposite",
+    "translation": "противоположный",
+    "learned": true
+  },
+  {
+    "term": "miss",
+    "translation": "скучать",
+    "learned": true
+  },
+  {
+    "term": "appropriate",
+    "translation": "подходящий",
+    "learned": true
+  },
+  {
+    "term": "terrible",
+    "translation": "ужасный",
+    "learned": true
+  },
+  {
+    "term": "stand",
+    "translation": "Выдержать",
+    "learned": true
+  },
+  {
+    "term": "famous",
+    "translation": "известный",
+    "learned": true
+  },
+  {
+    "term": "exchange",
+    "translation": "обмен",
+    "learned": true
+  },
+  {
+    "term": "hope",
+    "translation": "надеяться",
+    "learned": true
+  },
+  {
+    "term": "gap",
+    "translation": "пробел",
+    "learned": true
+  },
+  {
+    "term": "worried",
+    "translation": "беспокоится",
+    "learned": true
+  },
+  {
+    "term": "excited",
+    "translation": "взволнованный",
+    "learned": true
+  },
+  {
+    "term": "agree",
+    "translation": "согласен",
+    "learned": true
+  },
+  {
+    "term": "guess",
+    "translation": "догадываться",
+    "learned": true
+  },
+  {
+    "term": "awesome",
+    "translation": "восхитительный",
+    "learned": true
+  },
+  {
+    "term": "result",
+    "translation": "результат",
+    "learned": true
+  },
+  {
+    "term": "laugh",
+    "translation": "смеяться",
+    "learned": true
+  },
+  {
+    "term": "climber",
+    "translation": "альпинист",
+    "learned": true
+  },
+  {
+    "term": "rubbish",
+    "translation": "мусор",
+    "learned": true
+  },
+  {
+    "term": "impertinent",
+    "translation": "наглый",
+    "learned": true
+  },
+  {
+    "term": "cheers",
+    "translation": "подбадривать",
+    "learned": true
+  },
+  {
+    "term": "land",
+    "translation": "земля",
+    "learned": true
+  },
+  {
+    "term": "in advance",
+    "translation": "заранее",
+    "learned": true
+  },
+  {
+    "term": "without",
+    "translation": "без",
+    "learned": true
+  },
+  {
+    "term": "sadness",
+    "translation": "печаль",
+    "learned": true
+  },
+  {
+    "term": "believe",
+    "translation": "верить",
+    "learned": true
+  },
+  {
+    "term": "tears",
+    "translation": "слезы",
+    "learned": true
+  },
+  {
+    "term": "half",
+    "translation": "половина",
+    "learned": true
+  },
+  {
+    "term": "during",
+    "translation": "в течение",
+    "learned": true
+  },
+  {
+    "term": "pool",
+    "translation": "бассейн",
+    "learned": true
+  },
+  {
+    "term": "jealous",
+    "translation": "ревнивый",
+    "learned": true
+  },
+  {
+    "term": "singer",
+    "translation": "певец",
+    "learned": true
+  },
+  {
+    "term": "ask",
+    "translation": "спрашивать",
+    "learned": true
+  },
+  {
+    "term": "beside",
+    "translation": "Кроме(ещё)",
+    "learned": true
+  },
+  {
+    "term": "Different",
+    "translation": "Различный",
+    "learned": true
+  },
+  {
+    "term": "soft",
+    "translation": "мягкий/тихий",
+    "learned": true
+  },
+  {
+    "term": "Ride",
+    "translation": "Ездить",
+    "learned": true
+  },
+  {
+    "term": "train",
+    "translation": "поезд",
+    "learned": true
+  },
+  {
+    "term": "noise",
+    "translation": "шум",
+    "learned": true
+  },
+  {
+    "term": "awful",
+    "translation": "ужасный",
+    "learned": true
+  },
+  {
+    "term": "classmate",
+    "translation": "одноклассник",
+    "learned": true
+  },
+  {
+    "term": "Record",
+    "translation": "Запись",
+    "learned": true
+  },
+  {
+    "term": "interview",
+    "translation": "интервью",
+    "learned": true
+  },
+  {
+    "term": "Boring",
+    "translation": "Скучный",
+    "learned": true
+  },
+  {
+    "term": "lucky",
+    "translation": "удачливый",
+    "learned": true
+  },
+  {
+    "term": "let",
+    "translation": "позволять",
+    "learned": true
+  },
+  {
+    "term": "remove",
+    "translation": "удалить",
+    "learned": true
+  },
+  {
+    "term": "still",
+    "translation": "ещё",
+    "learned": true
+  },
+  {
+    "term": "strict",
+    "translation": "строгий",
+    "learned": true
+  },
+  {
+    "term": "celebrate",
+    "translation": "праздновать",
+    "learned": true
+  },
+  {
+    "term": "at the age",
+    "translation": "в возрасте",
+    "learned": true
+  },
+  {
+    "term": "Fill",
+    "translation": "Заполнить",
+    "learned": true
+  },
+  {
+    "term": "letter",
+    "translation": "письмо",
+    "learned": true
+  },
+  {
+    "term": "underline",
+    "translation": "подчеркивать",
+    "learned": true
+  },
+  {
+    "term": "them",
+    "translation": "их",
+    "learned": true
+  },
+  {
+    "term": "send",
+    "translation": "посылать",
+    "learned": true
+  },
+  {
+    "term": "hundreds",
+    "translation": "сотни",
+    "learned": true
+  },
+  {
+    "term": "exercise",
+    "translation": "упражнение",
+    "learned": true
+  },
+  {
+    "term": "listener",
+    "translation": "слушатель",
+    "learned": true
+  },
+  {
+    "term": "be at home",
+    "translation": "Быть дома",
+    "learned": true
+  },
+  {
+    "term": "Late",
+    "translation": "Поздно",
+    "learned": true
+  },
+  {
+    "term": "Yesterday",
+    "translation": "Вчера",
+    "learned": true
+  },
+  {
+    "term": "Tomorrow",
+    "translation": "Завтра",
+    "learned": true
+  },
+  {
+    "term": "self",
+    "translation": "сам",
+    "learned": true
+  },
+  {
+    "term": "types",
+    "translation": "печатать",
+    "learned": true
+  },
+  {
+    "term": "until",
+    "translation": "До",
+    "learned": true
+  },
+  {
+    "term": "get out of bed",
+    "translation": "вылезай из постели",
+    "learned": true
+  },
+  {
+    "term": "second",
+    "translation": "второй",
+    "learned": true
+  },
+  {
+    "term": "younger",
+    "translation": "моложе",
+    "learned": true
+  },
+  {
+    "term": "unusual",
+    "translation": "необычный",
+    "learned": true
+  },
+  {
+    "term": "difficult",
+    "translation": "трудный",
+    "learned": true
+  },
+  {
+    "term": "anywhere",
+    "translation": "везде",
+    "learned": true
+  },
+  {
+    "term": "older",
+    "translation": "старший",
+    "learned": true
+  },
+  {
+    "term": "italics",
+    "translation": "курсив",
+    "learned": true
+  },
+  {
+    "term": "part",
+    "translation": "часть",
+    "learned": true
+  },
+  {
+    "term": "disagree",
+    "translation": "не соглашаться",
+    "learned": true
+  },
+  {
+    "term": "lies",
+    "translation": "лгать/врать",
+    "learned": true
+  },
+  {
+    "term": "Fall asleep",
+    "translation": "заснуть",
+    "learned": true
+  },
+  {
+    "term": "discuss",
+    "translation": "обсуждать",
+    "learned": true
+  },
+  {
     "term": "describe",
     "translation": "описывать",
     "learned": true
   },
   {
-    "id": "4366ebfe-98df-4055-95b9-205169cabf7b",
-    "term": "specialities",
-    "translation": "особое блюдо",
+    "term": "us",
+    "translation": "нас",
     "learned": true
   },
   {
-    "id": "0e4ff236-d9c3-472d-a463-09469080b18a",
-    "term": "cheap",
-    "translation": "дешевый",
+    "term": "Fresh rolls",
+    "translation": "свежие булочки",
     "learned": true
   },
   {
-    "id": "c1bffc5a-202c-47d2-8798-15970eb9d141",
-    "term": "street food",
-    "translation": "уличная еда",
+    "term": "verbs",
+    "translation": "глаголы",
     "learned": true
   },
   {
-    "id": "53b4b1ef-b150-4a78-a65f-c50300107a04",
-    "term": "plenty",
-    "translation": "множество",
+    "term": "mean",
+    "translation": "означать",
     "learned": true
   },
   {
-    "id": "de899480-7b03-46a4-8264-44dbef94bc0f",
-    "term": "in a hurry",
-    "translation": "в спешке",
+    "term": "practice",
+    "translation": "практика",
     "learned": true
   },
   {
-    "id": "feb345ab-b824-459d-be54-9eee20452d4c",
-    "term": "such as",
-    "translation": "такие как",
+    "term": "decided",
+    "translation": "решительный",
     "learned": true
   },
   {
-    "id": "67cba55d-9d73-403e-a317-14ac7be00ca8",
-    "term": "equipment",
-    "translation": "оборудование",
+    "term": "Today",
+    "translation": "Сегодня",
     "learned": true
   },
   {
-    "id": "539ca3e4-4475-485b-b119-4347ed60d1f4",
-    "term": "customer",
-    "translation": "покупатель",
+    "term": "genre",
+    "translation": "жанр",
     "learned": true
   },
   {
-    "id": "ad29141e-858c-48f7-8982-6f967be17aa6",
-    "term": "goods",
-    "translation": "товары",
+    "term": "adventure",
+    "translation": "приключение",
     "learned": true
   },
   {
-    "id": "e5a59129-ee40-4f62-8127-c2a5bc596cbe",
-    "term": "huge",
-    "translation": "огромный",
+    "term": "follow",
+    "translation": "следовать",
     "learned": true
   },
   {
-    "id": "3f3b48f8-17ec-423d-9f51-40ee5b59bf99",
-    "term": "certain way",
-    "translation": "определенным образом",
+    "term": "Are you like",
+    "translation": "Быть похожим на кого-то",
     "learned": true
   },
   {
-    "id": "609a6ef5-b0f1-449e-ba79-703d2cd98a1b",
-    "term": "last",
-    "translation": "последний",
+    "term": "these",
+    "translation": "эти",
     "learned": true
   },
   {
-    "id": "7c5b2982-eb2e-4029-857a-1e05e951b377",
-    "term": "throw",
-    "translation": "брасать",
+    "term": "preposition",
+    "translation": "предлог",
     "learned": true
   },
   {
-    "id": "f711af35-8e74-4797-8223-af821fa0ea60",
+    "term": "A true for me",
+    "translation": "Истина для меня",
+    "learned": true
+  },
+  {
+    "term": "What about you",
+    "translation": "А что насчет тебя",
+    "learned": true
+  },
+  {
+    "term": "inside",
+    "translation": "внутри",
+    "learned": true
+  },
+  {
+    "term": "drums",
+    "translation": "барабаны",
+    "learned": true
+  },
+  {
+    "term": "band",
+    "translation": "группа",
+    "learned": true
+  },
+  {
+    "term": "Then",
+    "translation": "Затем",
+    "learned": true
+  },
+  {
+    "term": "east",
+    "translation": "восток",
+    "learned": true
+  },
+  {
+    "term": "met",
+    "translation": "Встречать",
+    "learned": true
+  },
+  {
+    "term": "another",
+    "translation": "другой",
+    "learned": true
+  },
+  {
+    "term": "remember",
+    "translation": "помнить",
+    "learned": true
+  },
+  {
+    "term": "same",
+    "translation": "одинаковый",
+    "learned": true
+  },
+  {
+    "term": "hairdryer",
+    "translation": "фен",
+    "learned": true
+  },
+  {
+    "term": "just",
+    "translation": "только",
+    "learned": true
+  },
+  {
+    "term": "did",
+    "translation": "сделал",
+    "learned": true
+  },
+  {
+    "term": "move",
+    "translation": "двигаться",
+    "learned": true
+  },
+  {
+    "term": "common",
+    "translation": "общий",
+    "learned": true
+  },
+  {
+    "term": "building",
+    "translation": "здание",
+    "learned": true
+  },
+  {
+    "term": "arrive",
+    "translation": "прибывать",
+    "learned": true
+  },
+  {
+    "term": "enjoy",
+    "translation": "наслаждаться",
+    "learned": true
+  },
+  {
+    "term": "floor",
+    "translation": "этаж",
+    "learned": true
+  },
+  {
+    "term": "both",
+    "translation": "оба",
+    "learned": true
+  },
+  {
+    "term": "alone",
+    "translation": "один",
+    "learned": true
+  },
+  {
+    "term": "art",
+    "translation": "искусство",
+    "learned": true
+  },
+  {
+    "term": "wait",
+    "translation": "ждать",
+    "learned": true
+  },
+  {
+    "term": "each",
+    "translation": "каждый",
+    "learned": true
+  },
+  {
+    "term": "their",
+    "translation": "их",
+    "learned": true
+  },
+  {
+    "term": "west",
+    "translation": "запад",
+    "learned": true
+  },
+  {
+    "term": "as an",
+    "translation": "как",
+    "learned": true
+  },
+  {
+    "term": "surprising",
+    "translation": "удивительный",
+    "learned": true
+  },
+  {
+    "term": "ourselves",
+    "translation": "сами",
+    "learned": true
+  },
+  {
+    "term": "forget",
+    "translation": "забывать",
+    "learned": true
+  },
+  {
+    "term": "reason",
+    "translation": "причина",
+    "learned": true
+  },
+  {
+    "term": "pack",
+    "translation": "упаковка",
+    "learned": true
+  },
+  {
+    "term": "cry",
+    "translation": "плакать",
+    "learned": true
+  },
+  {
+    "term": "wear",
+    "translation": "носить",
+    "learned": true
+  },
+  {
+    "term": "behind",
+    "translation": "позади",
+    "learned": true
+  },
+  {
+    "term": "recently",
+    "translation": "недавно",
+    "learned": true
+  },
+  {
+    "term": "our",
+    "translation": "наш",
+    "learned": true
+  },
+  {
+    "term": "party",
+    "translation": "вечеринка",
+    "learned": true
+  },
+  {
+    "term": "First",
+    "translation": "первый",
+    "learned": true
+  },
+  {
+    "term": "yourself",
+    "translation": "себя",
+    "learned": true
+  },
+  {
+    "term": "ever",
+    "translation": "когда-либо",
+    "learned": true
+  },
+  {
+    "term": "cheaper",
+    "translation": "более дешевый",
+    "learned": true
+  },
+  {
+    "term": "over",
+    "translation": "над",
+    "learned": true
+  },
+  {
+    "term": "around",
+    "translation": "вокруг",
+    "learned": true
+  },
+  {
+    "term": "daily",
+    "translation": "ежедневный",
+    "learned": true
+  },
+  {
+    "term": "is located",
+    "translation": "Находится",
+    "learned": true
+  },
+  {
+    "term": "all kinds",
+    "translation": "все виды",
+    "learned": true
+  },
+  {
+    "term": "to",
+    "translation": "до/к",
+    "learned": true
+  },
+  {
+    "term": "spend",
+    "translation": "тратить",
+    "learned": true
+  },
+  {
+    "term": "most",
+    "translation": "наибольший",
+    "learned": true
+  },
+  {
+    "term": "prefer",
+    "translation": "предпочитать",
+    "learned": true
+  },
+  {
+    "term": "travel",
+    "translation": "путешествовать",
+    "learned": true
+  },
+  {
+    "term": "juice",
+    "translation": "сок",
+    "learned": true
+  },
+  {
+    "term": "again",
+    "translation": "снова",
+    "learned": true
+  },
+  {
+    "term": "dress up",
+    "translation": "нарядиться",
+    "learned": true
+  },
+  {
+    "term": "town",
+    "translation": "город",
+    "learned": true
+  },
+  {
+    "term": "kitchen",
+    "translation": "кухня",
+    "learned": true
+  },
+  {
+    "term": "taking",
+    "translation": "принимая",
+    "learned": true
+  },
+  {
+    "term": "insert",
+    "translation": "вставлять",
+    "learned": true
+  },
+  {
+    "term": "exciting",
+    "translation": "захватывающий",
+    "learned": true
+  },
+  {
+    "term": "wide",
+    "translation": "широкий",
+    "learned": true
+  },
+  {
+    "term": "select",
+    "translation": "выбирать",
+    "learned": true
+  },
+  {
+    "term": "values",
+    "translation": "ценности",
+    "learned": true
+  },
+  {
+    "term": "lovely",
+    "translation": "прекрасный",
+    "learned": true
+  },
+  {
+    "term": "loud",
+    "translation": "громкий",
+    "learned": true
+  },
+  {
+    "term": "shallow",
+    "translation": "мелкий",
+    "learned": true
+  },
+  {
+    "term": "integer",
+    "translation": "целое число",
+    "learned": true
+  },
+  {
+    "term": "far",
+    "translation": "далеко",
+    "learned": true
+  },
+  {
+    "term": "sharp",
+    "translation": "острый",
+    "learned": true
+  },
+  {
+    "term": "thick",
+    "translation": "толстый",
+    "learned": true
+  },
+  {
+    "term": "thin",
+    "translation": "тонкий",
+    "learned": true
+  },
+  {
+    "term": "quiet",
+    "translation": "тихий",
+    "learned": true
+  },
+  {
+    "term": "deep",
+    "translation": "глубокий",
+    "learned": true
+  },
+  {
+    "term": "narrow",
+    "translation": "узкий",
+    "learned": true
+  },
+  {
+    "term": "more",
+    "translation": "больше",
+    "learned": true
+  },
+  {
+    "term": "sofa",
+    "translation": "диван",
+    "learned": true
+  },
+  {
+    "term": "near",
+    "translation": "рядом",
+    "learned": true
+  },
+  {
+    "term": "dishes",
+    "translation": "блюда",
+    "learned": true
+  },
+  {
+    "term": "trash",
+    "translation": "мусор",
+    "learned": true
+  },
+  {
+    "term": "overtime",
+    "translation": "сверхурочные",
+    "learned": true
+  },
+  {
+    "term": "catch the train",
+    "translation": "успеть на поезд",
+    "learned": true
+  },
+  {
+    "term": "wash",
+    "translation": "мыть",
+    "learned": true
+  },
+  {
+    "term": "dry",
+    "translation": "сухой",
+    "learned": true
+  },
+  {
+    "term": "circle",
+    "translation": "круг",
+    "learned": true
+  },
+  {
     "term": "thousand",
     "translation": "тысяча",
     "learned": true
   },
   {
-    "id": "3ed4def3-3ddb-4f0e-a8d3-40426d9d7746",
-    "term": "squash",
-    "translation": "давить",
+    "term": "hear",
+    "translation": "слышать",
     "learned": true
   },
   {
-    "id": "3956f4f7-52c0-4f87-9319-94c28b37a64a",
-    "term": "square",
-    "translation": "площадь",
+    "term": "retired",
+    "translation": "в отставке",
     "learned": true
   },
   {
-    "id": "4219f536-182e-4787-831a-0c0f0f8edd63",
-    "term": "hurt",
-    "translation": "травмировать",
+    "term": "Turn off",
+    "translation": "Выключить",
     "learned": true
   },
   {
-    "id": "0185e045-e261-4aa2-9e1d-4ffe09de048d",
-    "term": "messy",
-    "translation": "бардак",
+    "term": "traffic",
+    "translation": "движение",
     "learned": true
   },
   {
-    "id": "632cc9f9-6aac-4f57-a4ae-b79f52cc7245",
-    "term": "Enjoy your meal",
-    "translation": "приятного апетита",
+    "term": "body",
+    "translation": "тело",
     "learned": true
   },
   {
-    "id": "c62505a5-6340-45b3-b1bb-64568f05c5ae",
-    "term": "Here you are",
-    "translation": "вот, пожалуйста",
+    "term": "afford",
+    "translation": "позволить себе",
     "learned": true
   },
   {
-    "id": "c20385fd-25b8-4112-80ea-284f596a9d3d",
-    "term": "pans",
-    "translation": "копейки",
+    "term": "place",
+    "translation": "место",
     "learned": true
   },
   {
-    "id": "5a11acc6-8ec2-4062-9459-906f4d3e013b",
-    "term": "pands",
-    "translation": "фунты",
+    "term": "better",
+    "translation": "лучше",
+    "learned": true
+  },
+  {
+    "term": "Turn on",
+    "translation": "Включить",
+    "learned": true
+  },
+  {
+    "term": "took",
+    "translation": "взял",
+    "learned": true
+  },
+  {
+    "term": "improve",
+    "translation": "улучшить",
+    "learned": true
+  },
+  {
+    "term": "nobody",
+    "translation": "никто",
+    "learned": true
+  },
+  {
+    "term": "apply",
+    "translation": "применять",
+    "learned": true
+  },
+  {
+    "term": "best",
+    "translation": "лучший",
+    "learned": true
+  },
+  {
+    "term": "for",
+    "translation": "для",
+    "learned": true
+  },
+  {
+    "term": "put",
+    "translation": "положить",
+    "learned": true
+  },
+  {
+    "term": "sure",
+    "translation": "конечно",
+    "learned": true
+  },
+  {
+    "term": "spell it",
+    "translation": "произнесите это по буквам",
+    "learned": true
+  },
+  {
+    "term": "it",
+    "translation": "оно",
+    "learned": true
+  },
+  {
+    "term": "wall",
+    "translation": "стена",
+    "learned": true
+  },
+  {
+    "term": "notebook",
+    "translation": "блокнот",
+    "learned": true
+  },
+  {
+    "term": "There",
+    "translation": "Там",
+    "learned": true
+  },
+  {
+    "term": "things",
+    "translation": "вещи",
+    "learned": true
+  },
+  {
+    "term": "broken",
+    "translation": "сломанный",
+    "learned": true
+  },
+  {
+    "term": "need it",
+    "translation": "нужно",
+    "learned": true
+  },
+  {
+    "term": "everybody",
+    "translation": "все",
+    "learned": true
+  },
+  {
+    "term": "extra",
+    "translation": "дополнительный",
+    "learned": true
+  },
+  {
+    "term": "understand",
+    "translation": "понимать",
+    "learned": true
+  },
+  {
+    "term": "condition",
+    "translation": "состояние",
+    "learned": true
+  },
+  {
+    "term": "responsible",
+    "translation": "ответственный",
+    "learned": true
+  },
+  {
+    "term": "cool",
+    "translation": "крутой",
+    "learned": true
+  },
+  {
+    "term": "keep",
+    "translation": "хранить",
+    "learned": true
+  },
+  {
+    "term": "istant",
+    "translation": "постоянный",
+    "learned": true
+  },
+  {
+    "term": "chance",
+    "translation": "шанс",
+    "learned": true
+  },
+  {
+    "term": "ready",
+    "translation": "готовый",
+    "learned": true
+  },
+  {
+    "term": "quickly",
+    "translation": "быстро",
+    "learned": true
+  },
+  {
+    "term": "try",
+    "translation": "пробовать",
+    "learned": true
+  },
+  {
+    "term": "super",
+    "translation": "супер",
+    "learned": true
+  },
+  {
+    "term": "hyper",
+    "translation": "сверх",
+    "learned": true
+  },
+  {
+    "term": "weekdays",
+    "translation": "будни",
+    "learned": true
+  },
+  {
+    "term": "dinner",
+    "translation": "обед",
+    "learned": true
+  },
+  {
+    "term": "before bedtime",
+    "translation": "перед сном",
+    "learned": true
+  },
+  {
+    "term": "workout",
+    "translation": "тренировка",
+    "learned": true
+  },
+  {
+    "term": "soccer",
+    "translation": "футбол",
+    "learned": true
+  },
+  {
+    "term": "get",
+    "translation": "получить",
+    "learned": true
+  },
+  {
+    "term": "hardly",
+    "translation": "едва",
+    "learned": true
+  },
+  {
+    "term": "rarely/hardly ever",
+    "translation": "редко/почти никогда",
+    "learned": true
+  },
+  {
+    "term": "often",
+    "translation": "часто",
+    "learned": true
+  },
+  {
+    "term": "usually",
+    "translation": "обычно",
+    "learned": true
+  },
+  {
+    "term": "always",
+    "translation": "всегда",
+    "learned": true
+  },
+  {
+    "term": "do exercise",
+    "translation": "делать физические упражнения",
+    "learned": true
+  },
+  {
+    "term": "routine",
+    "translation": "рутина",
+    "learned": true
+  },
+  {
+    "term": "Fall",
+    "translation": "падать",
+    "learned": true
+  },
+  {
+    "term": "words",
+    "translation": "слова",
+    "learned": true
+  },
+  {
+    "term": "spring",
+    "translation": "весна",
+    "learned": true
+  },
+  {
+    "term": "autumn",
+    "translation": "осень",
+    "learned": true
+  },
+  {
+    "term": "leave",
+    "translation": "покидать",
+    "learned": true
+  },
+  {
+    "term": "cheep",
+    "translation": "дешевый",
+    "learned": true
+  },
+  {
+    "term": "write",
+    "translation": "писать",
+    "learned": true
+  },
+  {
+    "term": "may be",
+    "translation": "может быть",
+    "learned": true
+  },
+  {
+    "term": "exhibition",
+    "translation": "выставка",
+    "learned": true
+  },
+  {
+    "term": "dark",
+    "translation": "темный",
+    "learned": true
+  },
+  {
+    "term": "owl",
+    "translation": "сова",
+    "learned": true
+  },
+  {
+    "term": "pictures",
+    "translation": "картинки",
+    "learned": true
+  },
+  {
+    "term": "Flat",
+    "translation": "квартира",
+    "learned": true
+  },
+  {
+    "term": "cosy",
+    "translation": "уютный",
+    "learned": true
+  },
+  {
+    "term": "magazines",
+    "translation": "журналы",
+    "learned": true
+  },
+  {
+    "term": "Under",
+    "translation": "Под",
+    "learned": true
+  },
+  {
+    "term": "listen",
+    "translation": "слушать",
+    "learned": true
+  },
+  {
+    "term": "kind",
+    "translation": "добрый",
+    "learned": true
+  },
+  {
+    "term": "vacation",
+    "translation": "отпуск",
+    "learned": true
+  },
+  {
+    "term": "which",
+    "translation": "который",
+    "learned": true
+  },
+  {
+    "term": "how much",
+    "translation": "сколько, не можем посчитать",
+    "learned": true
+  },
+  {
+    "term": "how",
+    "translation": "как",
+    "learned": true
+  },
+  {
+    "term": "who",
+    "translation": "кто",
+    "learned": true
+  },
+  {
+    "term": "waiter",
+    "translation": "официант",
+    "learned": true
+  },
+  {
+    "term": "rude",
+    "translation": "грубый",
+    "learned": true
+  },
+  {
+    "term": "young",
+    "translation": "молодой",
+    "learned": true
+  },
+  {
+    "term": "old",
+    "translation": "старый",
+    "learned": true
+  },
+  {
+    "term": "drive",
+    "translation": "водить",
+    "learned": true
+  },
+  {
+    "term": "how many",
+    "translation": "сколько, что можем посчитать",
+    "learned": true
+  },
+  {
+    "term": "why",
+    "translation": "почему?",
+    "learned": true
+  },
+  {
+    "term": "where",
+    "translation": "где, куда, откуда",
+    "learned": true
+  },
+  {
+    "term": "when",
+    "translation": "когда",
+    "learned": true
+  },
+  {
+    "term": "What",
+    "translation": "что, какой, какая, какие",
+    "learned": true
+  },
+  {
+    "term": "say",
+    "translation": "сказать",
+    "learned": true
+  },
+  {
+    "term": "make the bed",
+    "translation": "заправить постель",
+    "learned": true
+  },
+  {
+    "term": "wake up",
+    "translation": "просыпаться",
+    "learned": true
+  },
+  {
+    "term": "make",
+    "translation": "делать",
+    "learned": true
+  },
+  {
+    "term": "sometimes",
+    "translation": "иногда",
+    "learned": true
+  },
+  {
+    "term": "drink",
+    "translation": "пить",
+    "learned": true
+  },
+  {
+    "term": "stay",
+    "translation": "остаться",
+    "learned": true
+  },
+  {
+    "term": "feel",
+    "translation": "чувствовать",
+    "learned": true
+  },
+  {
+    "term": "go for a walk",
+    "translation": "идти гулять",
+    "learned": true
+  },
+  {
+    "term": "want",
+    "translation": "хотеть",
+    "learned": true
+  },
+  {
+    "term": "can",
+    "translation": "могу",
+    "learned": true
+  },
+  {
+    "term": "everything",
+    "translation": "всё",
+    "learned": true
+  },
+  {
+    "term": "rainy",
+    "translation": "дождливый",
+    "learned": true
+  },
+  {
+    "term": "tidy up",
+    "translation": "убирать",
+    "learned": true
+  },
+  {
+    "term": "cook",
+    "translation": "готовить",
+    "learned": true
+  },
+  {
+    "term": "open the window",
+    "translation": "открыть окно",
+    "learned": true
+  },
+  {
+    "term": "play",
+    "translation": "играть",
+    "learned": true
+  },
+  {
+    "term": "Let's",
+    "translation": "Давайте",
+    "learned": true
+  },
+  {
+    "term": "See you later",
+    "translation": "Увидимся позже",
+    "learned": true
+  },
+  {
+    "term": "to be late",
+    "translation": "опаздывать",
+    "learned": true
+  },
+  {
+    "term": "have a rest",
+    "translation": "отдыхать",
+    "learned": true
+  },
+  {
+    "term": "jacket",
+    "translation": "куртка",
+    "learned": true
+  },
+  {
+    "term": "thirsty",
+    "translation": "хотеть пить",
+    "learned": true
+  },
+  {
+    "term": "What's wrong?",
+    "translation": "Что случилось?",
+    "learned": true
+  },
+  {
+    "term": "are you OK?",
+    "translation": "Вы в порядке?",
+    "learned": true
+  },
+  {
+    "term": "I'm tired",
+    "translation": "Я устал",
+    "learned": true
+  },
+  {
+    "term": "Flowers",
+    "translation": "Цветы",
+    "learned": true
+  },
+  {
+    "term": "columns",
+    "translation": "Столбцы",
+    "learned": true
+  },
+  {
+    "term": "poor",
+    "translation": "Бедный",
+    "learned": true
+  },
+  {
+    "term": "slow",
+    "translation": "медленный",
+    "learned": true
+  },
+  {
+    "term": "plant",
+    "translation": "растение",
+    "learned": true
+  },
+  {
+    "term": "Complete the sentences",
+    "translation": "Закончите предложения",
+    "learned": true
+  },
+  {
+    "term": "plurals",
+    "translation": "множественное число",
+    "learned": true
+  },
+  {
+    "term": "Thursday",
+    "translation": "Четверг",
+    "learned": true
+  },
+  {
+    "term": "bus",
+    "translation": "автобус",
+    "learned": true
+  },
+  {
+    "term": "see",
+    "translation": "видеть",
+    "learned": true
+  },
+  {
+    "term": "table",
+    "translation": "стол",
+    "learned": true
+  },
+  {
+    "term": "pencil",
+    "translation": "карандаш",
+    "learned": true
+  },
+  {
+    "term": "cup",
+    "translation": "чашка",
+    "learned": true
+  },
+  {
+    "term": "pen",
+    "translation": "ручка",
+    "learned": true
+  },
+  {
+    "term": "use",
+    "translation": "использовать",
+    "learned": true
+  },
+  {
+    "term": "look",
+    "translation": "смотреть",
+    "learned": true
+  },
+  {
+    "term": "big",
+    "translation": "большой",
+    "learned": true
+  },
+  {
+    "term": "week",
+    "translation": "неделя",
+    "learned": true
+  },
+  {
+    "term": "car",
+    "translation": "машина",
+    "learned": true
+  },
+  {
+    "term": "Fridge",
+    "translation": "холодильник",
+    "learned": true
+  },
+  {
+    "term": "ticket",
+    "translation": "билет",
+    "learned": true
+  },
+  {
+    "term": "dirty",
+    "translation": "грязный",
+    "learned": true
+  },
+  {
+    "term": "small",
+    "translation": "маленький",
+    "learned": true
+  },
+  {
+    "term": "Tuesday",
+    "translation": "Вторник",
+    "learned": true
+  },
+  {
+    "term": "Find",
+    "translation": "находить",
+    "learned": true
+  },
+  {
+    "term": "touch",
+    "translation": "прикасаться",
+    "learned": true
+  },
+  {
+    "term": "parents",
+    "translation": "родители",
+    "learned": true
+  },
+  {
+    "term": "gaps",
+    "translation": "пробелы",
+    "learned": true
+  },
+  {
+    "term": "bright",
+    "translation": "яркий",
+    "learned": true
+  },
+  {
+    "term": "can you repeat?",
+    "translation": "Вы можете повторить?",
+    "learned": true
+  },
+  {
+    "term": "how are you",
+    "translation": "как ты?",
+    "learned": true
+  },
+  {
+    "term": "Funny",
+    "translation": "веселый",
+    "learned": true
+  },
+  {
+    "term": "Answer the question",
+    "translation": "Ответьте на вопрос",
+    "learned": true
+  },
+  {
+    "term": "Example",
+    "translation": "Пример",
+    "learned": true
+  },
+  {
+    "term": "sentence",
+    "translation": "предложение",
+    "learned": true
+  },
+  {
+    "term": "each other",
+    "translation": "друг с другом",
+    "learned": true
+  },
+  {
+    "term": "together",
+    "translation": "вместе",
+    "learned": true
+  },
+  {
+    "term": "know",
+    "translation": "знать",
+    "learned": true
+  },
+  {
+    "term": "live",
+    "translation": "жить",
+    "learned": true
+  },
+  {
+    "term": "busy",
+    "translation": "занятый",
+    "learned": true
+  },
+  {
+    "term": "married",
+    "translation": "состоящий в браке",
+    "learned": true
+  },
+  {
+    "term": "dangerous",
+    "translation": "опасный",
+    "learned": true
+  },
+  {
+    "term": "sad",
+    "translation": "грустный",
+    "learned": true
+  },
+  {
+    "term": "learn",
+    "translation": "учить",
+    "learned": true
+  },
+  {
+    "term": "Belarusian",
+    "translation": "Белорус",
+    "learned": true
+  },
+  {
+    "term": "life",
+    "translation": "жизнь",
+    "learned": true
+  },
+  {
+    "term": "country",
+    "translation": "страна",
+    "learned": true
+  },
+  {
+    "term": "Favourite",
+    "translation": "любимый",
+    "learned": true
+  },
+  {
+    "term": "easy",
+    "translation": "простой",
+    "learned": true
+  },
+  {
+    "term": "what is your name?",
+    "translation": "как тебя зовут?",
+    "learned": true
+  },
+  {
+    "term": "where are you from?",
+    "translation": "Откуда ты?",
+    "learned": true
+  },
+  {
+    "term": "how old are you?",
+    "translation": "сколько тебе лет?",
+    "learned": true
+  },
+  {
+    "term": "Friend",
+    "translation": "друг",
+    "learned": true
+  },
+  {
+    "term": "meet",
+    "translation": "встречать",
+    "learned": true
+  },
+  {
+    "term": "weekend",
+    "translation": "выходные",
+    "learned": true
+  },
+  {
+    "term": "see you",
+    "translation": "увидимся",
+    "learned": true
+  },
+  {
+    "term": "good morning",
+    "translation": "доброе утро",
+    "learned": true
+  },
+  {
+    "term": "smart",
+    "translation": "умный",
+    "learned": true
+  },
+  {
+    "term": "too",
+    "translation": "тоже",
+    "learned": true
+  },
+  {
+    "term": "and you?",
+    "translation": "а ты?",
     "learned": true
   }
 ]
