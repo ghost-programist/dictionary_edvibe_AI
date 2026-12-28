@@ -501,15 +501,23 @@ function renderTask1() {
       <p class="prompt">Нажмите на слово, чтобы увидеть перевод</p>
       <p id="flip-word" class="big-word">${escapeHtml(word.term)}</p>
       <div class="actions">
+        <button id="prev-1" class="btn ghost" type="button" ${session.index === 0 ? "disabled" : ""}>Назад</button>
         <button id="next-1" class="btn primary" type="button">Дальше</button>
       </div>
     </div>`;
   const flip = document.getElementById("flip-word");
+  const previous = document.getElementById("prev-1");
   const next = document.getElementById("next-1");
   flip.addEventListener("click", () => {
     revealed = !revealed;
     flip.textContent = revealed ? word.translation : word.term;
     flip.classList.toggle("revealed", revealed);
+  });
+  previous.addEventListener("click", () => {
+    if (session.index > 0) {
+      session.index -= 1;
+      renderTask();
+    }
   });
   next.addEventListener("click", nextInTask);
 }
@@ -568,7 +576,7 @@ function renderTask3() {
   const batch = session.matchQueue[session.matchBatch] || session.matchQueue[0];
   const left = shuffle(batch);
   const right = shuffle(batch);
-  let selectedLeft = null;
+  let selectedItem = null;
   const matched = new Set();
   const remainingPairs = () => batch.length - matched.size;
 
@@ -599,7 +607,7 @@ function renderTask3() {
 
   function clearSelection() {
     els.taskRoot.querySelectorAll(".match-item.selected").forEach((el) => el.classList.remove("selected"));
-    selectedLeft = null;
+    selectedItem = null;
   }
 
   els.taskRoot.querySelectorAll(".match-item").forEach((btn) => {
@@ -608,24 +616,19 @@ function renderTask3() {
       const id = btn.dataset.id;
       const side = btn.dataset.side;
       const feedback = document.getElementById("feedback");
-      if (side === "left") {
+      if (!selectedItem || selectedItem.side === side) {
         clearSelection();
-        selectedLeft = id;
+        selectedItem = { id, side };
         btn.classList.add("selected");
         return;
       }
-      if (!selectedLeft) {
-        feedback.className = "feedback bad";
-        feedback.textContent = "Сначала выберите слово слева";
-        return;
-      }
-      if (selectedLeft === id) {
+      if (selectedItem.id === id) {
         matched.add(id);
         els.taskRoot.querySelectorAll(`[data-id="${id}"]`).forEach((el) => {
           el.classList.add("correct");
           el.classList.remove("selected");
         });
-        selectedLeft = null;
+        selectedItem = null;
         feedback.className = "feedback ok";
         feedback.textContent = "Пара собрана";
         els.remain.textContent = `Осталось: ${remainingPairs()}`;
@@ -734,10 +737,11 @@ function scramble(term) {
 }
 
 async function finishSession() {
+  const completedIds = new Set(session.items.map((word) => word.id));
+  completedIds.forEach((id) => selectedWordIds.delete(id));
   if (session.mode === "unlearned") {
-    const ids = new Set(session.items.map((w) => w.id));
-    words = words.map((w) => (ids.has(w.id) ? { ...w, learned: true } : w));
-    ids.forEach((id) => selectedWordIds.delete(id));
+    const completedWords = session.items.map((word) => ({ ...word, learned: true }));
+    words = [...completedWords, ...words.filter((word) => !completedIds.has(word.id))];
     await saveWords();
   }
   els.remain.textContent = "Осталось: 0";
